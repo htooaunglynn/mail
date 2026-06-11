@@ -1,0 +1,80 @@
+textarea {
+    min-height: 400px;
+}
+
+/* ── Mailbox email rows ─────────────────────────────────── */
+.email-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 10px 14px;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    margin-bottom: 4px;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.email-row:hover {
+    background-color: #e9ecef;
+}
+
+.email-unread {
+    background-color: #ffffff;
+    font-weight: 600;
+}
+
+.email-read {
+    background-color: #f1f3f5;
+    font-weight: normal;
+}
+
+.email-sender {
+    min-width: 180px;
+}
+
+.email-subject {
+    flex: 1;
+}
+
+.email-timestamp {
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+/* ── Single email detail view ───────────────────────────── */
+.email-detail {
+    max-width: 760px;
+}
+
+.email-meta {
+    width: 100%;
+    margin-bottom: 12px;
+    border-collapse: collapse;
+}
+
+.email-meta th {
+    width: 80px;
+    padding: 4px 10px 4px 0;
+    color: #6c757d;
+    font-weight: 600;
+    vertical-align: top;
+}
+
+.email-meta td {
+    padding: 4px 0;
+}
+
+.email-actions {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.email-body {
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-family: inherit;
+    font-size: 1rem;
+    margin-top: 8px;
+}
